@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espacios naturales cerca de Valencia: Albufera, Sierra Calderona y litoral | Mateo Navarro</title>
+  <meta name="description" content="Guía práctica para planificar excursiones de un día desde Valencia hacia la Albufera, la Sierra Calderona y el litoral con seguridad y respeto al entorno.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mateo Navarro">
+  <link rel="canonical" href="https://mnavarro-rutas78.onrender.com/">
+  <style>
+    :root {
+      --lino: #f7f4ee;
+      --hoja: #ffffff;
+      --corteza: #2f2b26;
+      --pino: #3d6649;
+      --texto: #23201c;
+      --gris: #5f5951;
+      --borde: #ddd5c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--lino);
+      color: var(--texto);
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 14.8px;
+      line-height: 1.7;
+    }
+    .nat-encabezado {
+      background: var(--hoja);
+      border-bottom: 3px solid var(--corteza);
+      padding: 1.55rem 1.25rem;
+    }
+    .nat-encabezado-interior {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .nat-etiqueta {
+      font-size: 0.77rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--pino);
+    }
+    h1, h2, h3 {
+      font-family: "Book Antiqua", Palatino, Georgia, serif;
+      color: var(--corteza);
+    }
+    .nat-encabezado-interior h1 {
+      margin: 0.42rem 0 0.48rem;
+      font-size: 1.88rem;
+      line-height: 1.24;
+    }
+    .nat-entradilla {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--gris);
+    }
+    .nat-cuadricula {
+      max-width: 960px;
+      margin: 1.85rem auto 2.6rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 252px;
+      gap: 1.4rem;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .nat-cuadricula {
+        grid-template-columns: 1fr;
+      }
+    }
+    article.nat-articulo {
+      background: var(--hoja);
+      border: 1px solid var(--borde);
+      padding: 1.85rem 2rem;
+    }
+    @media (max-width: 600px) {
+      article.nat-articulo {
+        padding: 1.35rem 1.1rem;
+      }
+    }
+    article.nat-articulo h2 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.28rem;
+    }
+    article.nat-articulo h2:first-child {
+      margin-top: 0;
+    }
+    ol.nat-pasos {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.4rem;
+      counter-reset: etapa;
+    }
+    ol.nat-pasos li {
+      counter-increment: etapa;
+      position: relative;
+      padding-left: 2.35rem;
+      margin-bottom: 0.85rem;
+    }
+    ol.nat-pasos li::before {
+      content: counter(etapa);
+      position: absolute;
+      left: 0;
+      top: 0.15rem;
+      width: 1.55rem;
+      height: 1.55rem;
+      border-radius: 50%;
+      background: var(--pino);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    table.nat-tabla {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.1rem 0 1.35rem;
+      font-size: 0.87rem;
+    }
+    table.nat-tabla th,
+    table.nat-tabla td {
+      border: 1px solid var(--borde);
+      padding: 0.58rem 0.68rem;
+      text-align: left;
+    }
+    table.nat-tabla th {
+      background: #eceae2;
+      color: var(--corteza);
+    }
+    aside.nat-lateral {
+      background: var(--hoja);
+      border: 1px solid var(--borde);
+      border-top: 4px solid var(--pino);
+      padding: 1.25rem;
+      font-size: 0.87rem;
+      color: var(--gris);
+    }
+    aside.nat-lateral h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.05rem;
+    }
+    aside.nat-lateral ul {
+      padding-left: 1.05rem;
+      margin: 0 0 1rem;
+    }
+    aside.nat-lateral li {
+      margin-bottom: 0.45rem;
+    }
+    footer.nat-pie {
+      max-width: 960px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--gris);
+    }
+    a {
+      color: var(--pino);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Espacios naturales cerca de Valencia: preparar salidas de un día a la Albufera, la Sierra Calderona y el litoral",
+    "description": "Notas prácticas para organizar caminatas y escapadas tranquilas de proximidad en el entorno natural de Valencia respetando la fauna, los senderos y la estación del año.",
+    "inLanguage": "es-ES",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Mateo Navarro",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Valencia, España"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="nat-encabezado">
+    <div class="nat-encabezado-interior">
+      <div class="nat-etiqueta">Naturaleza y rutas de proximidad | Valencia, España | 2026-12-05</div>
+      <h1>Espacios naturales cerca de Valencia: preparar salidas de un día a la Albufera, la Sierra Calderona y el litoral</h1>
+      <p class="nat-entradilla">Por Mateo Navarro: cómo planificar excursiones sencillas a menos de una hora de la ciudad con equipo sobrio y mínimo impacto ambiental.</p>
+    </div>
+  </header>
+
+  <div class="nat-cuadricula">
+    <main>
+      <article class="nat-articulo">
+        <h2>1. Tres paisajes distintos a poca distancia de la ciudad</h2>
+        <p>Una de las ventajas menos aprovechadas de vivir en Valencia es la variedad de entornos naturales accesibles en menos de una hora. Al sur se extienden las dunas, la dehesa y el humedal de la Albufera; hacia el norte y el interior aparecen las crestas de rodeno y los pinares de la Sierra Calderona; y entre ambos conviven caminos de huerta y tramos costeros tranquilos fuera de la temporada estival.</p>
+        <p>Los recursos sobre biodiversidad, humedales y espacios protegidos del <a href="https://www.miteco.gob.es/" rel="noopener noreferrer">Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO)</a> recuerdan el valor ecológico de estos ecosistemas mediterráneos y la importancia de transitar siempre por los senderos señalizados para no alterar la flora dunar ni la nidificación de aves acuáticas.</p>
+
+        <h2>2. Cuatro pasos previos antes de salir de excursión</h2>
+        <p>Incluso una caminata de dos o tres horas se disfruta mucho más cuando se prepara la tarde anterior con cuatro comprobaciones básicas, incluidas las incidencias de carreteras en la <a href="https://www.dgt.es/" rel="noopener noreferrer">DGT</a> si se accede en coche compartido:</p>
+        <ol class="nat-pasos">
+          <li><strong>Ajustar el horario a la luz y al calor:</strong> en primavera y otoño cualquier franja es agradable, mientras que en meses cálidos conviene comenzar antes de las ocho de la mañana y evitar laderas sin sombra al mediodía.</li>
+          <li><strong>Calzado y agua suficientes:</strong> en la Sierra Calderona la piedra suelta y los desniveles moderados piden zapatillas de senderismo con buena suela y al menos un litro y medio de agua por persona.</li>
+          <li><strong>Mapa descargado sin conexión:</strong> guardar la ruta en el teléfono en modo sin datos y llevar una pequeña libreta o referencia de cruces evita depender de la cobertura en barrancos.</li>
+          <li><strong>Residuos de vuelta a casa:</strong> incluso los restos orgánicos alteran la fauna local; llevar una bolsa ligera en la mochila asegura dejar el mirador exactamente como se encontró.</li>
+        </ol>
+
+        <h2>3. Comparativa rápida de tres entornos de cercanía</h2>
+        <p>Según las estadísticas de usos del territorio y población del <a href="https://www.ine.es/" rel="noopener noreferrer">INE</a>, la proximidad entre áreas urbanas y zonas naturales exige repartir mejor las visitas a lo largo del año para evitar saturaciones en domingos concretos.</p>
+        <table class="nat-tabla">
+          <thead>
+            <tr>
+              <th>Entorno cercano</th>
+              <th>Tipo de terreno</th>
+              <th>Época más cómoda</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Albufera y Dehesa del Saler</td>
+              <td>Llano, sendas de arena y madera</td>
+              <td>Octubre a mayo, especialmente al amanecer y atardecer</td>
+            </tr>
+            <tr>
+              <td>Sierra Calderona</td>
+              <td>Pistas forestales y sendas con piedra de rodeno</td>
+              <td>Otoño, invierno suave y primavera temprana</td>
+            </tr>
+            <tr>
+              <td>Caminos de huerta y litoral norte</td>
+              <td>Asfalto rural y caminos compactos</td>
+              <td>Todo el año a primera hora o última tarde</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Salir temprano, caminar sin prisas y observar los cambios estacionales del paisaje convierte cada fin de semana en una pausa real sin necesidad de realizar largos viajes por carretera.</p>
+      </article>
+    </main>
+
+    <aside class="nat-lateral">
+      <h2>Lista sobria de mochila</h2>
+      <ul>
+        <li>Cantimplora de agua, gorra y protección solar incluso en días nublados.</li>
+        <li>Cortavientos ligero para miradores altos o brisa de costa.</li>
+        <li>Prismáticos sencillos para observar aves en la Albufera sin acercarse.</li>
+      </ul>
+      <h2>Sobre el autor</h2>
+      <p><strong>Mateo Navarro</strong> comparte desde Valencia cuadernos prácticos sobre naturaleza de cercanía, movilidad, vivienda y cultura en España. Contenido estrictamente informativo.</p>
+    </aside>
+  </div>
+
+  <footer class="nat-pie">
+    Mateo Navarro | Valencia, España | Cuaderno independiente de rutas y naturaleza cercana (2026-12-05)
+  </footer>
+</body>
+</html>
