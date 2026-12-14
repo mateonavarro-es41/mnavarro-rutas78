@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parques naturales del interior valenciano: preparar salidas a la Serra de Mariola y Chera-Sot de Chera | Mateo Navarro</title>
+  <meta name="description" content="Guía práctica para organizar excursiones de un día en la Serra de Mariola y Chera-Sot de Chera: balizaje de senderos, equipo y respeto al medio natural.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mateo Navarro">
+  <link rel="canonical" href="https://mnavarro-rutas78.onrender.com/notes/parques-naturales-interior-valencia-serra-mariola-chera-sot.html">
+  <style>
+    :root {
+      --lino: #f7f4ee;
+      --hoja: #ffffff;
+      --corteza: #2f2b26;
+      --pino: #3d6649;
+      --texto: #23201c;
+      --gris: #5f5951;
+      --borde: #ddd5c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--lino);
+      color: var(--texto);
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 14.8px;
+      line-height: 1.7;
+    }
+    .nat-encabezado {
+      background: var(--hoja);
+      border-bottom: 3px solid var(--corteza);
+      padding: 1.55rem 1.25rem;
+    }
+    .nat-encabezado-interior {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .nat-barra-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nat-etiqueta {
+      font-size: 0.77rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--pino);
+    }
+    .nat-volver {
+      font-size: 0.84rem;
+      color: var(--corteza);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    h1, h2, h3 {
+      font-family: "Book Antiqua", Palatino, Georgia, serif;
+      color: var(--corteza);
+    }
+    .nat-encabezado-interior h1 {
+      margin: 0.42rem 0 0.48rem;
+      font-size: 1.88rem;
+      line-height: 1.24;
+    }
+    .nat-entradilla {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--gris);
+    }
+    .nat-cuadricula {
+      max-width: 960px;
+      margin: 1.85rem auto 2.6rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 252px;
+      gap: 1.4rem;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .nat-cuadricula {
+        grid-template-columns: 1fr;
+      }
+    }
+    article.nat-articulo {
+      background: var(--hoja);
+      border: 1px solid var(--borde);
+      padding: 1.85rem 2rem;
+    }
+    @media (max-width: 600px) {
+      article.nat-articulo {
+        padding: 1.35rem 1.1rem;
+      }
+    }
+    article.nat-articulo h2 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.28rem;
+    }
+    article.nat-articulo h2:first-child {
+      margin-top: 0;
+    }
+    ol.nat-pasos {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.4rem;
+      counter-reset: etapa;
+    }
+    ol.nat-pasos li {
+      counter-increment: etapa;
+      position: relative;
+      padding-left: 2.35rem;
+      margin-bottom: 0.85rem;
+    }
+    ol.nat-pasos li::before {
+      content: counter(etapa);
+      position: absolute;
+      left: 0;
+      top: 0.15rem;
+      width: 1.55rem;
+      height: 1.55rem;
+      border-radius: 50%;
+      background: var(--pino);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    table.nat-tabla {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.1rem 0 1.35rem;
+      font-size: 0.87rem;
+    }
+    table.nat-tabla th,
+    table.nat-tabla td {
+      border: 1px solid var(--borde);
+      padding: 0.58rem 0.68rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.nat-tabla th {
+      background: #eceae2;
+      color: var(--corteza);
+    }
+    aside.nat-lateral {
+      background: var(--hoja);
+      border: 1px solid var(--borde);
+      border-top: 4px solid var(--pino);
+      padding: 1.25rem;
+      font-size: 0.87rem;
+      color: var(--gris);
+    }
+    aside.nat-lateral h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.05rem;
+    }
+    aside.nat-lateral ul {
+      padding-left: 1.05rem;
+      margin: 0 0 1rem;
+    }
+    aside.nat-lateral li {
+      margin-bottom: 0.45rem;
+    }
+    footer.nat-pie {
+      max-width: 960px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--gris);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    a {
+      color: var(--pino);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Parques naturales del interior valenciano: preparar salidas a la Serra de Mariola y Chera-Sot de Chera",
+    "description": "Guía práctica para organizar excursiones de un día en la Serra de Mariola y Chera-Sot de Chera: balizaje de senderos, equipo y respeto al medio natural.",
+    "inLanguage": "es-ES",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {
+      "@type": "Person",
+      "name": "Mateo Navarro",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Valencia, España"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="nat-encabezado">
+    <div class="nat-encabezado-interior">
+      <div class="nat-barra-top">
+        <span class="nat-etiqueta">Naturaleza e interior valenciano #02 | Valencia, España | 2026-12-14</span>
+        <a class="nat-volver" href="/">Volver al inicio</a>
+      </div>
+      <h1>Parques naturales del interior valenciano: preparar salidas a la Serra de Mariola y Chera-Sot de Chera</h1>
+      <p class="nat-entradilla">Por Mateo Navarro: claves prácticas para caminar con calma por la media montaña valenciana, interpretar las marcas de sendero y cuidar ecosistemas frágiles.</p>
+    </div>
+  </header>
+
+  <div class="nat-cuadricula">
+    <main>
+      <article class="nat-articulo">
+        <h2>1. Dos espacios de interior con personalidad propia</h2>
+        <p>Más allá de la franja costera y de las salidas cortas junto a la ciudad, el interior de la Comunidad Valenciana ofrece macizos de media montaña muy bien conservados a poco más de una hora de Valencia. Hacia el sur, el Parque Natural de la Serra de Mariola se extiende entre las provincias de Alicante y Valencia por municipios como Bocairent, Agres, Banyeres de Mariola, Alfafara, Cocentaina, Muro de Alcoy y Alcoy. Su relieve supera los mil trescientos metros en el pico Montcabrer y conserva antiguos neveros de piedra seca, manantiales y una flora aromática singular.</p>
+        <p>Hacia el noroeste de la provincia de Valencia, el Parque Natural de Chera-Sot de Chera destaca además como primer parque geológico de la comunidad. Sus barrancos, pliegues calcáreos, el entorno del embalse de Buseo y el curso del río Sot muestran un paisaje de fuertes contrastes donde conviene adaptar el ritmo al desnivel real del terreno. Las fichas sobre biodiversidad y espacios protegidos del <a href="https://www.miteco.gob.es/" rel="noopener noreferrer">Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO)</a> recuerdan que estos entornos de media montaña albergan hábitats sensibles al pisoteo fuera de senda y a las alteraciones de la fauna.</p>
+
+        <h2>2. Preparar el acceso, el balizaje y el cambio térmico</h2>
+        <p>A diferencia de una caminata llana por la costa, en Mariola o en Chera la temperatura puede bajar entre seis y diez grados respecto al centro de Valencia, especialmente en invierno o en umbrías ventosas. Antes de salir en coche hacia puertos de interior o carreteras comarcales estrechas, revisar el estado de la circulación y posibles incidencias en la <a href="https://www.dgt.es/" rel="noopener noreferrer">Dirección General de Tráfico (DGT)</a> aporta margen y tranquilidad.</p>
+        <ol class="nat-pasos">
+          <li><strong>Leer las marcas homologadas en el camino:</strong> los trazos blancos y amarillos señalan senderos de Pequeño Recorrido (PR), los blancos y verdes indican Senderos Locales (SL) más breves y un aspa advierte de dirección equivocada.</li>
+          <li><strong>Vestirse por capas ligeras:</strong> camiseta transpirable, forro fino y cortavientos impermeable ocupan poco espacio y evitan enfriarse al llegar a un collado o a una cava histórica.</li>
+          <li><strong>Respetar flora, fuentes y silencio:</strong> no arrancar plantas aromáticas en Mariola, no encender fuego en ninguna época y mantener a los perros atados para no inquietar aves ni ganado.</li>
+          <li><strong>Calcular el regreso con luz diurna:</strong> en diciembre el sol se esconde pronto detrás de los barrancos; planificar la vuelta al pueblo al menos una hora antes del anochecer evita bajar pistas pedregosas a oscuras.</li>
+        </ol>
+
+        <h2>3. Comparativa práctica para elegir tu próxima excursión</h2>
+        <table class="nat-tabla">
+          <thead>
+            <tr>
+              <th>Parque natural</th>
+              <th>Rasgo principal</th>
+              <th>Recomendación de visita</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Serra de Mariola</td>
+              <td>Macizo calizo, fuentes, tejos de Agres y cavas de nieve</td>
+              <td>Rutas circulares desde Bocairent, Agres o Alcoy con calzado de buena suela</td>
+            </tr>
+            <tr>
+              <td>Chera-Sot de Chera</td>
+              <td>Fosa tectónica, embalse de Buseo, cascadas y barrancos</td>
+              <td>Itinerarios geológicos señalizados evitando crecidas tras lluvias intensas</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Aparcando en las zonas habilitadas de los pueblos y pasando por el centro de visitantes o por un comercio local al terminar la ruta se contribuye además a que estas comarcas mantengan vivo su tejido rural sin saturar las pistas forestales.</p>
+      </article>
+    </main>
+
+    <aside class="nat-lateral">
+      <h2>Repaso antes de salir</h2>
+      <ul>
+        <li>Mapa descargado sin cobertura y batería externa pequeña.</li>
+        <li>Al menos un litro y medio de agua y fruta seca.</li>
+        <li>Chaqueta cortavientos y gorro fino en meses fríos.</li>
+        <li>Bolsa propia para devolver todos los residuos a casa.</li>
+      </ul>
+      <h2>Sobre el autor</h2>
+      <p><strong>Mateo Navarro</strong> comparte desde Valencia notas prácticas sobre naturaleza cercana y vida cotidiana. Consulta también la guía de la Albufera y la Sierra Calderona en la <a href="/">página de inicio</a>.</p>
+    </aside>
+  </div>
+
+  <footer class="nat-pie">
+    <span>Mateo Navarro | Valencia, España</span>
+    <span><a href="/">Inicio</a> | 2026-12-14</span>
+  </footer>
+</body>
+</html>
